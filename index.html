@@ -152,7 +152,7 @@ let moi = memo.get("ml-moi");
 let st = memo.get("ml-partie");
 let vu = null;
 let pres = null;
-const ui = { anim: { vu: null, on: false }, coupe: false, choix: null, carte: false, passe: null, voteLocal: null, revoir: null, erreur: "", quitter: false, horsLigne: false, attente: false };
+const ui = { anim: { vu: memo.get("ml-anim"), on: false }, coupe: false, choix: null, carte: false, passe: null, voteLocal: null, revoir: null, erreur: "", quitter: false, horsLigne: false, attente: false };
 
 function sortir() {
   for (const c of clients) try { c.end(true) } catch {}
@@ -652,6 +652,7 @@ function revelation(s) {
   const cle = s && ["resultat", "fantome"].includes(s.phase) ? s.code + s.manche + s.dernier + s.cle : null;
   if (!cle || cle === ui.anim.vu) return;
   ui.anim = { vu: cle, on: true };
+  memo.set("ml-anim", cle);
   const x = s.joueurs.find(q => q.id === s.dernier);
   if (!x) return;
   const [, cl, nom] = ROLE[x.role];
