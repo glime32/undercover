@@ -32,7 +32,8 @@ h2 { font-size: 20px; display: flex; align-items: center; gap: 8px }
 p { margin: 0 }
 .sur { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--gris); font-weight: 700 }
 .aide { color: var(--gris); font-size: 15px }
-.barre { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px }
+.barre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; min-height: 40px }
+.barre > .ligne { flex-wrap: wrap; justify-content: flex-end; gap: 6px; margin-left: auto }
 .barre b { font-family: var(--titre); font-size: 20px }
 .barre b em { font-style: normal; color: var(--violet-clair) }
 .bloc { background: var(--fond); border: 1px solid var(--trait); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 12px; min-width: 0 }
