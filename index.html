@@ -212,13 +212,19 @@ function recu(sujet, texte, garde) {
 
 setInterval(() => {
   if (!salle) return;
-  if (moi?.hote && st) lireJoueurs(); else envoyer();
+  if (moi?.hote && st) { lireJoueurs(); if (Date.now() - envoye > 60000) diffuserEtat() } else envoyer();
 }, 10000);
+
+let envoye = 0;
+function diffuserEtat() {
+  const { deja, ...pub } = st;
+  diffuser("etat", pub);
+  envoye = Date.now();
+}
 
 function publier() {
   memo.set("ml-partie", st);
-  const { deja, ...pub } = st;
-  diffuser("etat", pub);
+  diffuserEtat();
   render();
 }
 
