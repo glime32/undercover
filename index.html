@@ -199,6 +199,7 @@ function recu(sujet, texte, garde) {
   try { d = texte ? JSON.parse(texte) : null } catch { return }
   if (garde && d && Date.now() - (d.t || 0) > 120000) return;
   if (sujet === "etat" && !moi?.hote) {
+    if (vu?.phase === "parole" && d?.phase === "vote" && Math.abs(vu.fin - Date.now()) < 2000 && bipFait !== vu.fin) { bipFait = vu.fin; bip() }
     vu = d && d.code === moi?.code ? d : null;
     if (vu) ui.attente = false;
     if (vu && pres && vu.phase !== "vote" && pres.vote) { pres.vote = null; envoyer() }
