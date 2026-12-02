@@ -199,14 +199,17 @@ function recu(sujet, texte, garde) {
   try { d = texte ? JSON.parse(texte) : null } catch { return }
   if (garde && d && Date.now() - (d.t || 0) > 120000) return;
   if (sujet === "etat" && !moi?.hote) {
+    if (d && vu && d.code === vu.code && (d.t || 0) < (vu.t || 0)) return;
     if (vu?.phase === "parole" && d?.phase === "vote" && Math.abs(vu.fin - Date.now()) < 2000 && bipFait !== vu.fin) { bipFait = vu.fin; bip() }
     vu = d && d.code === moi?.code ? d : null;
     if (vu) ui.attente = false;
     if (vu && pres && vu.phase !== "vote" && pres.vote) { pres.vote = null; envoyer() }
     render();
   } else if (sujet.startsWith("j/") && moi?.hote && st) {
-    if (d && typeof d.id === "string") joueursVus.set(d.id, { p: d, t: Date.now() });
-    else joueursVus.delete(sujet.slice(2));
+    if (d && typeof d.id === "string") {
+      if ((d.t || 0) < (joueursVus.get(d.id)?.p.t || 0)) return;
+      joueursVus.set(d.id, { p: d, t: Date.now() });
+    } else joueursVus.delete(sujet.slice(2));
     lireJoueurs();
   }
 }
