@@ -13,7 +13,7 @@ La plupart des joueurs (les Civils) reçoivent le même mot, un ou deux Undercov
 
 ## Avoir sa propre copie
 
-Tout le jeu est dans `index.html`. Copie le dépôt (Fork) et active GitHub Pages, ou :
+Tout le jeu est dans `index.html` et `jeu.js`. Copie le dépôt (Fork) et active GitHub Pages, ou :
 
 ```sh
 git clone https://github.com/glime32/undercover
