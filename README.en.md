@@ -7,7 +7,7 @@ A secret-word party game in a single page: https://glime32.github.io/undercover/
 Most players, the Civilians, get the same word. One or two Undercovers get a close one, and Mr White gets none. Each player describes their word in turn, you debate, then the host eliminates somebody and their role shows up on every phone.
 
 - 3 to 20 players, on one phone passed around, each on their own with the game code, or both.
-- About 190 pairs of words in 9 categories.
+- About 300 pairs of words in 9 categories.
 - Discussion timer from 1 to 10 minutes, with a sound at the end.
 - Optional: a new word every round, secret votes on each phone.
 

@@ -7,7 +7,7 @@ Jeu d'ambiance à mots secrets, en une seule page : https://glime32.github.io/un
 La plupart des joueurs (les Civils) reçoivent le même mot, un ou deux Undercovers reçoivent un mot voisin, et Mr White n'a aucun mot. On décrit son mot chacun son tour, on débat, puis l'hôte élimine quelqu'un et son rôle s'affiche sur tous les téléphones.
 
 - De 3 à 20 joueurs, sur un seul téléphone qu'on se passe, chacun sur le sien avec le code de la partie, ou un mélange des deux.
-- Environ 190 paires de mots en 9 catégories, dont « Grand n'importe quoi ».
+- Environ 300 paires de mots en 9 catégories, dont « Grand n'importe quoi ».
 - Minuteur de discussion (1 à 10 min) avec un son à la fin.
 - En option : nouveau mot à chaque manche, vote secret sur chaque téléphone.
 
