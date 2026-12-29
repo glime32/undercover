@@ -13,6 +13,8 @@ Most players, the Civilians, get the same word. One or two Undercovers get a clo
 
 ## Run your own copy
 
+**Download:** [latest release](https://github.com/glime32/undercover/releases/latest), ready to use.
+
 The whole game is `index.html` and `jeu.js`. Fork the repository and turn on GitHub Pages, or:
 
 ```sh

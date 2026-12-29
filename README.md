@@ -11,6 +11,8 @@ La plupart des joueurs (les Civils) reçoivent le même mot, un ou deux Undercov
 - Minuteur de discussion (1 à 10 min) avec un son à la fin.
 - En option : nouveau mot à chaque manche, vote secret sur chaque téléphone.
 
+**Télécharger :** [dernière version](https://github.com/glime32/undercover/releases/latest), prêt à servir.
+
 ## Avoir sa propre copie
 
 Tout le jeu est dans `index.html` et `jeu.js`. Copie le dépôt (Fork) et active GitHub Pages, ou :
